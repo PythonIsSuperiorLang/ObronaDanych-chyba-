@@ -1,0 +1,4 @@
+subjectAltName = DNS:localhost
+extendedKeyUsage = serverAuth
+keyUsage = critical, digitalSignature
+basicConstraints = critical, CA:FALSE

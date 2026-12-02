@@ -1,0 +1,3 @@
+extendedKeyUsage = clientAuth
+keyUsage = critical, digitalSignature
+basicConstraints = critical, CA:FALSE
